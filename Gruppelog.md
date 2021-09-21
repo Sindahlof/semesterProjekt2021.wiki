@@ -17,7 +17,9 @@ Tilstede: Alle
 
 Referat:
 Vi har udarbejdet vores samarbejdskontrakt.
+
 Vi har rettet vores samarbejdskontrakt til efter vejledermødet.
+
 Vi har brainstormet idéer ift. FN's 17 verdensmål.
 
 
