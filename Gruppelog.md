@@ -5,17 +5,20 @@
 
 ### Tirsdag - Projektarbejde
 
-Sted: Gruppe rum Ø32-603a-2
+Sted: Grupperum Ø32-603a-2
 
-Tidspunkt: 11:00 - xx
+Tidspunkt: 11:00 - 15.40
 
-Forberedelse: ingen forberedelse 
+Forberedelse: Ingen forberedelse 
 
-Dagsorden: Samarbejdes kontrakt, vejleder kontrakt, vejleder møde og opstart på problem analyse
+Dagsorden: Samarbejdskontrakt, vejlederkontrakt, vejledermøde og opstart på problemanalyse
 
 Tilstede: Alle
 
 Referat:
+Vi har udarbejdet vores samarbejdskontrakt.
+Vi har rettet vores samarbejdskontrakt til efter vejledermødet.
+Vi har brainstormet idéer ift. FN's 17 verdensmål.
 
 
 
