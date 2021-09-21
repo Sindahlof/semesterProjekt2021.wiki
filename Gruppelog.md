@@ -16,6 +16,7 @@ Dagsorden: Samarbejdskontrakt, vejlederkontrakt, vejledermøde og opstart på pr
 Tilstede: Alle
 
 Referat:
+
 Vi har udarbejdet vores samarbejdskontrakt.
 
 Vi har rettet vores samarbejdskontrakt til efter vejledermødet.
