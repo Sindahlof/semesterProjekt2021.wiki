@@ -1,5 +1,5 @@
 
-# Gruppelog: Forslag til skabelon
+# Gruppelog
 
 ## Uge 38
 
