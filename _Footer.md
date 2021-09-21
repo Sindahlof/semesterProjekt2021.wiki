@@ -20,6 +20,6 @@ Referat:
 > * Tilføjelse i "Kursusdeltagelse og opgaveløsning": det forventes, at alle gruppemedlemmer er studieaktive.
 * Tilføjelse af et nyt afsnit i samarbejdsaftalen: "Kommunikation"
 > * Et punkt: det forventes, at alle gruppemedlemmer tjekker Messenger-gruppen og Teams-gruppen mindst en gang dagligt.
-* Vi skal have udarbejdet en vejlederkontrakt.
+* Udarbejdelse af en vejlederkontrakt
 * En kort diskussion om problemanalyse-fasen: problemorienteret projektarbejde modul 4 og modul 5
 * Diskussion om plan for projektet og vejledermøde
