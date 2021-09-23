@@ -25,13 +25,13 @@ Vi har brainstormet idéer ift. FN's 17 verdensmål.
 
 ### Torsdag - Projektarbejde
 
-Sted: Software studiezone
+Sted: Software-studiezone
 
 Tidspunkt: 14:00 - 15.00
 
 Forberedelse: Ingen forberedelse 
 
-Dagsorden: Download af World of Zuul-koden og gennemgang af koden
+Dagsorden: Download og afprøvning af World of Zuul-koden
 
 Tilstede: Alle undtagen Marcus (sygdom)
 
