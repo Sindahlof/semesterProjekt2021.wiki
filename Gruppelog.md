@@ -27,7 +27,7 @@ Vi har brainstormet idéer ift. FN's 17 verdensmål.
 
 Sted: Software-studiezone
 
-Tidspunkt: 14:00 - 15.00
+Tidspunkt: 14:00 - 15.30
 
 Forberedelse: Ingen forberedelse 
 
