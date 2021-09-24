@@ -43,3 +43,10 @@ Vi har prøvet at spille World of Zuul med den eksisterende kode.
 
 Vi har planlagt, hvad alle gruppemedlemmer skal lave til næste gang (tirsdag).
 - Det forventes, at alle gruppemedlemmer har læst World of Zuul-koden og skrevet kommentarer til den.
+
+### Fredag - minimøde
+
+Tidspunkt: 20:00 - 20:21
+
+Referat: 
+Sugani og Frederik har holdt et kort møde om vejledning på tirsdag, der er blevet sendt en mail til Mads med information
