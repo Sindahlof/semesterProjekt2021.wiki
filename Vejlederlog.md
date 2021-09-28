@@ -1,18 +1,16 @@
 # Vejleder logbog
 
-## Vejlder møde uge 38
+## Vejledermøde uge 38
 
-Sted:
+Sted: Grupperum
 
-Tidspunkt: 
+Tidspunkt: kl. 13.43
 
-Forberedelse:
+Tilstede: Alle undtagen Eibert (cykel)
 
-Dagsorden:
+Dagsorden: Samarbejdsaftale og vejlederkontrakt
 
-Tilstede: 
-
-Referat: kl. 13.43
+Referat:
 * Refleksion over grunden til at udarbejde en samarbejdsaftale
 * Gennemgang af samarbejdsaftalen
 > * Ændring af arbejdstid om tirsdagen fra kl. 10-16 til kl. 9-18
@@ -27,3 +25,15 @@ Referat: kl. 13.43
 * Udarbejdelse af en vejlederkontrakt
 * En kort diskussion om problemanalyse-fasen: problemorienteret projektarbejde modul 4 og modul 5
 * Diskussion om plan for projektet og vejledermøde
+
+## Vejledermøde uge 39
+
+Sted: Grupperum
+
+Tidspunkt: kl. 
+
+Dagsorden: Gruppens idéer og vores tilgang til problemanalyse
+
+Tilstede: Alle (Eibert og Marcus - online)
+
+Referat:
