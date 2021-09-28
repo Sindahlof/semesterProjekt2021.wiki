@@ -13,7 +13,7 @@ Dagsorden: Samarbejdsaftale og vejlederkontrakt
 Referat:
 * Refleksion over grunden til at udarbejde en samarbejdsaftale
 * Gennemgang af samarbejdsaftalen
-* * Ændring af arbejdstid om tirsdagen fra kl. 10-16 til kl. 9-18
+* Ændring af arbejdstid om tirsdagen fra kl. 10-16 til kl. 9-18
 * * Ændring af arbejdstid om torsdagen fra kl. 14-16 til kl. 14-18
 * * Man skal forpligte sig til at lave det arbejde for de timer, man ikke har været til.
 * * Ift. online møder tjekker man ind med gruppen hver time i et opkald.
