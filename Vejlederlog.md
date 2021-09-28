@@ -37,3 +37,10 @@ Dagsorden: Gruppens idéer og vores tilgang til problemanalyse
 Tilstede: Alle (Eibert og Marcus - online)
 
 Referat:
+* Der blev talt om tilgangen til problemanalyse:
+> * Vælg et af FN's verdensmål.
+> * Dan et vidensgrundlag.
+> * Lav et problemtræ.
+* Der blev talt om posteren, der skal afleveres fredag d. 8. oktober.
+* Der blev talt om de specifikke krav til semesterprojektet.
+* Der blev lavet en officiel mødeindkaldelse til Mads.
