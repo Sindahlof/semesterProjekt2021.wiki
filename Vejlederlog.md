@@ -13,15 +13,15 @@ Dagsorden: Samarbejdsaftale og vejlederkontrakt
 Referat:
 * Refleksion over grunden til at udarbejde en samarbejdsaftale
 * Gennemgang af samarbejdsaftalen
-* Ændring af arbejdstid om tirsdagen fra kl. 10-16 til kl. 9-18
-* * Ændring af arbejdstid om torsdagen fra kl. 14-16 til kl. 14-18
-* * Man skal forpligte sig til at lave det arbejde for de timer, man ikke har været til.
-* * Ift. online møder tjekker man ind med gruppen hver time i et opkald.
-* * Det er kun muligt at have et vejledermøde om ugen.
-* * Dagsordenen indsættes i e-mailen om indkaldelse.
-* * Tilføjelse i "Kursusdeltagelse og opgaveløsning": det forventes, at alle gruppemedlemmer er studieaktive.
+> * Ændring af arbejdstid om tirsdagen fra kl. 10-16 til kl. 9-18
+> * Ændring af arbejdstid om torsdagen fra kl. 14-16 til kl. 14-18
+> * Man skal forpligte sig til at lave det arbejde for de timer, man ikke har været til.
+> * Ift. online møder tjekker man ind med gruppen hver time i et opkald.
+> * Det er kun muligt at have et vejledermøde om ugen.
+> * Dagsordenen indsættes i e-mailen om indkaldelse.
+> * Tilføjelse i "Kursusdeltagelse og opgaveløsning": det forventes, at alle gruppemedlemmer er studieaktive.
 * Tilføjelse af et nyt afsnit i samarbejdsaftalen: "Kommunikation"
-* * Et punkt: det forventes, at alle gruppemedlemmer tjekker Messenger-gruppen og Teams-gruppen mindst en gang dagligt.
+> * Et punkt: det forventes, at alle gruppemedlemmer tjekker Messenger-gruppen og Teams-gruppen mindst en gang dagligt.
 * Udarbejdelse af en vejlederkontrakt
 * En kort diskussion om problemanalyse-fasen: problemorienteret projektarbejde modul 4 og modul 5
 * Diskussion om plan for projektet og vejledermøde
