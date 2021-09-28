@@ -37,3 +37,4 @@ Dagsorden: Gruppens idéer og vores tilgang til problemanalyse
 Tilstede: Alle (Eibert og Marcus - online)
 
 Referat:
+* * hej
