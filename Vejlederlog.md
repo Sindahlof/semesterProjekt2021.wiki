@@ -30,7 +30,7 @@ Referat:
 
 Sted: Grupperum
 
-Tidspunkt: kl. 
+Tidspunkt: kl. 15.30
 
 Dagsorden: Gruppens idéer og vores tilgang til problemanalyse
 
