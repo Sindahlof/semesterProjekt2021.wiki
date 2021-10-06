@@ -98,8 +98,24 @@ Gruppen nåede frem til en problemformulering og nogle underspørgsmål på bagg
 
 Herefter blev de enkelte punkter på posteren uddelegeret, og disse skal skrives færdige til mandag d. 4 oktober, hvor gruppen mødes igen.
 
+## Uge 40
 
+### Tirsdag - Projektarbejde
 
+Sted: Grupperum Ø32-603a-2
 
+Tidspunkt: kl. 8:00 - 14.00
 
+Forberedelse: Færdiggørelse af hvert sit afsnit til posteren
 
+Dagsorden: Færdiggørelse af posteren og øvelse af fremlæggelse
+
+Tilstede: Alle
+
+Referat:
+
+Vi har færdiggjort vores poster.
+
+Vi har øvet fremlæggelsen af posteren og foretaget ændringer, som vi opdagede, da vi øvede.
+
+Vi har fremlagt posteren og fået feedback både fra vejlederen og klassen. Denne feedback er blevet nedskrevet i et dokument, som er lagt op på Teams.
