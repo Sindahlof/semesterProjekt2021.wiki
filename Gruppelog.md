@@ -1,4 +1,3 @@
-
 # Gruppelog
 
 ## Uge 38
@@ -7,7 +6,7 @@
 
 Sted: Grupperum Ø32-603a-2
 
-Tidspunkt: 11:00 - 15.40
+Tidspunkt: 11.00 - 15.40
 
 Forberedelse: Ingen forberedelse 
 
@@ -27,7 +26,7 @@ Vi har brainstormet idéer ift. FN's 17 verdensmål.
 
 Sted: Software-studiezone
 
-Tidspunkt: 14:00 - 15.30
+Tidspunkt: 14.00 - 15.30
 
 Forberedelse: Ingen forberedelse 
 
@@ -46,7 +45,7 @@ Vi har planlagt, hvad alle gruppemedlemmer skal lave til næste gang (tirsdag).
 
 ### Fredag - minimøde
 
-Tidspunkt: 20:00 - 20:20
+Tidspunkt: 20.00 - 20.20
 
 Referat: 
 Sugani og Frederik har holdt et kort møde om vejledning på tirsdag, hvorefter der er blevet sendt en mail til Mads med information.
@@ -56,9 +55,9 @@ Sugani og Frederik har holdt et kort møde om vejledning på tirsdag, hvorefter 
 ### Tirsdag - Projektarbejde
 Sted: Grupperum Ø32-603a-2
 
-Tidspunkt: 9:00 - 16.50
+Tidspunkt: 9.00 - 16.50
 
-Forberedelse: Gennemlæsning af World of Zuul-koden
+Forberedelse: At gennemlæse World of Zuul-koden
 
 Dagsorden: En fælles gennemgang af World of Zuul-koden, problemanalysen og problemtræet
 
@@ -82,9 +81,9 @@ Til gruppemødet på torsdag laver gruppen det endelige problemtræ i fællesska
 
 Sted: Enigma studiezone
 
-Tidspunkt: 12:00 - 15.30
+Tidspunkt: 12.00 - 15.30
 
-Forberedelse: Individuelt arbejde med spørgsmålene mht. problemanalysen/problemtræet
+Forberedelse: At arbejde individuelt med spørgsmålene mht. problemanalysen/problemtræet
 
 Dagsorden: Færdiggørelse af problemtræet for verdensmål 7 samt problemformulering og underspørgsmål
 
@@ -104,9 +103,9 @@ Herefter blev de enkelte punkter på posteren uddelegeret, og disse skal skrives
 
 Sted: Grupperum Ø32-603a-2
 
-Tidspunkt: kl. 9:00 - 14.00
+Tidspunkt: kl. 9.00 - 14.00
 
-Forberedelse: Færdiggørelse af hvert sit afsnit til posteren
+Forberedelse: At færdiggøre hvert sit afsnit til posteren
 
 Dagsorden: Færdiggørelse af posteren og øvelse af fremlæggelse
 
@@ -119,3 +118,21 @@ Vi har færdiggjort vores poster.
 Vi har øvet fremlæggelsen af posteren og foretaget ændringer, som vi opdagede, da vi øvede.
 
 Vi har fremlagt posteren og fået feedback både fra vejlederen og klassen. Denne feedback er blevet nedskrevet i et dokument, som er lagt op på Teams.
+
+### Onsdag - Projektarbejde
+
+Sted: J.A.R.V.I.S.
+
+Tidspunkt: 12:00 - 14:00
+
+Forberedelse: At kigge på feedbacken ift. hvert sit afsnit mht. posteren.
+
+Dagsorden: Gennemgang af feedbacken fra fremlæggelsen
+
+Tilstede: Alle
+
+Referat:
+
+Vi har kigget på kilder og diskuteret målgruppen.
+
+Alle gruppemedlemmer har ikke fået kigget på feedbacken ift. hvert sit afsnit mht. posteren derhjemme. Derfor har vi aftalt, at dette skal være gjort inden i morgen, hvor gruppen mødes igen. 
