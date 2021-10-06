@@ -104,7 +104,7 @@ Herefter blev de enkelte punkter på posteren uddelegeret, og disse skal skrives
 
 Sted: Grupperum Ø32-603a-2
 
-Tidspunkt: kl. 8:00 - 14.00
+Tidspunkt: kl. 9:00 - 14.00
 
 Forberedelse: Færdiggørelse af hvert sit afsnit til posteren
 
