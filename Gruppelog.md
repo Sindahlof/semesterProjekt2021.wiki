@@ -78,7 +78,7 @@ I gruppen uddelegeres de enkelte spørgsmål, som gruppen har produceret for at 
 
 Til gruppemødet på torsdag laver gruppen det endelige problemtræ i fællesskab.
 
-## Torsdag - Projektarbejde
+### Torsdag - Projektarbejde
 
 Sted: Enigma studiezone
 
