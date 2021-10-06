@@ -123,7 +123,7 @@ Vi har fremlagt posteren og fået feedback både fra vejlederen og klassen. Denn
 
 Sted: J.A.R.V.I.S.
 
-Tidspunkt: 12:00 - 14:00
+Tidspunkt: 12.00 - 13.00
 
 Forberedelse: At kigge på feedbacken ift. hvert sit afsnit mht. posteren.
 
