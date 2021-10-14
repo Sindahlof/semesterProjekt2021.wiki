@@ -136,3 +136,22 @@ Referat:
 Vi har kigget på kilder og diskuteret målgruppen.
 
 Alle gruppemedlemmer har ikke fået kigget på feedbacken ift. hvert sit afsnit mht. posteren derhjemme. Derfor har vi aftalt, at dette skal være gjort inden i morgen, hvor gruppen mødes igen. 
+
+## Uge 41
+
+### Torsdag - Projektarbejde
+
+Sted: Online
+
+Tidspunkt: kl. 13.00 - 18.00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: Færdiggørelse af programspecifikation, kravspecifikation og CRC-kort
+
+Tilstede: Alle
+
+Referat:
+
+Vi har lavet en programspecifikation, hvorefter vi har lavet en kravspecifikation med funktionelle og non-funktionelle krav. 
+Derefter har vi formuleret nogle designbegrænsninger og designbeslutninger.
