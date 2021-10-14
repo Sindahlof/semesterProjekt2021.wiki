@@ -37,7 +37,7 @@ Referat:
 Vi har downloadet World of Zuul-koden.
 Vi har prøvet at spille World of Zuul med den eksisterende kode.
 Vi har planlagt, hvad alle gruppemedlemmer skal lave til næste gang (tirsdag).
-- Det forventes, at alle gruppemedlemmer har læst World of Zuul-koden og skrevet kommentarer til den.
+Det forventes, at alle gruppemedlemmer har læst World of Zuul-koden og skrevet kommentarer til den.
 
 ### Fredag - minimøde
 
@@ -112,7 +112,7 @@ Sted: J.A.R.V.I.S.
 
 Tidspunkt: 12.00 - 13.00
 
-Forberedelse: At kigge på feedbacken ift. hvert sit afsnit mht. posteren.
+Forberedelse: At kigge på feedbacken ift. hvert sit afsnit mht. posteren
 
 Dagsorden: Gennemgang af feedbacken fra fremlæggelsen
 
@@ -129,7 +129,7 @@ Sted: Grupperum i TEK-bygningen
 
 Tidspunkt: 12.00 - 13.00
 
-Forberedelse: At kigge på feedbacken ift. hvert sit afsnit mht. posteren.
+Forberedelse: At kigge på feedbacken ift. hvert sit afsnit mht. posteren
 
 Dagsorden: Gennemgang af feedbacken fra fremlæggelsen og opdatering og aflevering af posteren 
 
@@ -146,7 +146,7 @@ Alle gruppemedlemmer har tjekket den opdaterede poster igennem og godkendt den, 
 
 Sted: Online
 
-Tidspunkt: kl. 13.00 - 18.00
+Tidspunkt: kl. 13.00 - 18.30
 
 Forberedelse: Ingen forberedelse
 
