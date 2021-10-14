@@ -127,7 +127,7 @@ Alle gruppemedlemmer har ikke fået kigget på feedbacken ift. hvert sit afsnit 
 
 Sted: Grupperum i TEK-bygningen
 
-Tidspunkt: 12.00 - 13.00
+Tidspunkt: 14.00 - 15.00
 
 Forberedelse: At kigge på feedbacken ift. hvert sit afsnit mht. posteren
 
