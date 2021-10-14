@@ -17,9 +17,7 @@ Tilstede: Alle
 Referat:
 
 Vi har udarbejdet vores samarbejdskontrakt.
-
 Vi har rettet vores samarbejdskontrakt til efter vejledermødet.
-
 Vi har brainstormet idéer ift. FN's 17 verdensmål.
 
 ### Torsdag - Projektarbejde
@@ -37,9 +35,7 @@ Tilstede: Alle undtagen Marcus (sygdom)
 Referat:
 
 Vi har downloadet World of Zuul-koden.
-
 Vi har prøvet at spille World of Zuul med den eksisterende kode.
-
 Vi har planlagt, hvad alle gruppemedlemmer skal lave til næste gang (tirsdag).
 - Det forventes, at alle gruppemedlemmer har læst World of Zuul-koden og skrevet kommentarer til den.
 
@@ -66,15 +62,10 @@ Tilstede: Alle
 Referat:
 
 Vi har kigget World of Zuul-koden igennem og sat kommentarer fælles for, at alle i gruppen får en forståelse af koden.
-
 Der blev lavet fire forskellige problemtræer for de forskellige løsningsforslag, der var blevet brainstormet sidst.
-
 Under vejledermødet får vi input fra Mads, hvilket resulterer i, at vi må lave vores problemtræ om og i stedet lave et stort problemtræ over det verdensmål, som vi vælger at arbejde med.
-
 Alle gruppemedlemmer bliver enige om at arbejde med verdensmål 7: bæredygtig energi. Gruppen finder fælles ud af, hvad hovedproblemerne er, som FN lægger vægt på. 
-
 I gruppen uddelegeres de enkelte spørgsmål, som gruppen har produceret for at kunne lave research om verdensmål 7 til gruppemødet på torsdag. 
-
 Til gruppemødet på torsdag laver gruppen det endelige problemtræ i fællesskab.
 
 ### Torsdag - Projektarbejde
@@ -92,9 +83,7 @@ Tilstede: Alle
 Referat:
 
 Gruppemedlemmerne fremlagde deres research i forbindelse med problemanalysen, og bagefter sammensatte gruppen i fællesskab et problemtræ.
-
-Gruppen nåede frem til en problemformulering og nogle underspørgsmål på baggrund af problemanalysen. 
-
+Gruppen nåede frem til en problemformulering og nogle underspørgsmål på baggrund af problemanalysen.
 Herefter blev de enkelte punkter på posteren uddelegeret, og disse skal skrives færdige til mandag d. 4 oktober, hvor gruppen mødes igen.
 
 ## Uge 40
@@ -114,9 +103,7 @@ Tilstede: Alle
 Referat:
 
 Vi har færdiggjort vores poster.
-
 Vi har øvet fremlæggelsen af posteren og foretaget ændringer, som vi opdagede, da vi øvede.
-
 Vi har fremlagt posteren og fået feedback både fra vejlederen og klassen. Denne feedback er blevet nedskrevet i et dokument, som er lagt op på Teams.
 
 ### Onsdag - Projektarbejde
@@ -134,8 +121,24 @@ Tilstede: Alle
 Referat:
 
 Vi har kigget på kilder og diskuteret målgruppen.
-
 Alle gruppemedlemmer har ikke fået kigget på feedbacken ift. hvert sit afsnit mht. posteren derhjemme. Derfor har vi aftalt, at dette skal være gjort inden i morgen, hvor gruppen mødes igen. 
+
+### Torsdag - Projektarbejde
+
+Sted: Grupperum i TEK-bygningen
+
+Tidspunkt: 12.00 - 13.00
+
+Forberedelse: At kigge på feedbacken ift. hvert sit afsnit mht. posteren.
+
+Dagsorden: Gennemgang af feedbacken fra fremlæggelsen og opdatering og aflevering af posteren 
+
+Tilstede: Alle undtagen Adam (sygdom)
+
+Referat:
+
+Vi har gennemgået feedbacken fra fremlæggelsen, hvorefter vi har opdateret posteren.
+Alle gruppemedlemmer har tjekket den opdaterede poster igennem og godkendt den, og så har vi afleveret posteren.
 
 ## Uge 41
 
@@ -155,3 +158,5 @@ Referat:
 
 Vi har lavet en programspecifikation, hvorefter vi har lavet en kravspecifikation med funktionelle og non-funktionelle krav. 
 Derefter har vi formuleret nogle designbegrænsninger og designbeslutninger.
+Vi har anvendt Verb/Noun-metoden på vores programspecifikation, som vi så har filtreret efterfølgende.
+Derefter har vi lavet CRC-kort for de forskellige klasser, som vi er kommet frem til med Verb/Noun-metoden og World of Zuul-koden.
