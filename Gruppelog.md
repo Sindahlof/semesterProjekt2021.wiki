@@ -49,6 +49,7 @@ Sugani og Frederik har holdt et kort møde om vejledning på tirsdag, hvorefter 
 ## Uge 39
 
 ### Tirsdag - Projektarbejde
+
 Sted: Grupperum Ø32-603a-2
 
 Tidspunkt: 9.00 - 16.50
@@ -70,7 +71,7 @@ Til gruppemødet på torsdag laver gruppen det endelige problemtræ i fællesska
 
 ### Torsdag - Projektarbejde
 
-Sted: Enigma studiezone
+Sted: Enigma-studiezone
 
 Tidspunkt: 12.00 - 15.30
 
@@ -160,3 +161,17 @@ Vi har lavet en programspecifikation, hvorefter vi har lavet en kravspecifikatio
 Derefter har vi formuleret nogle designbegrænsninger og designbeslutninger.
 Vi har anvendt Verb/Noun-metoden på vores programspecifikation, som vi så har filtreret efterfølgende.
 Derefter har vi lavet CRC-kort for de forskellige klasser, som vi er kommet frem til med Verb/Noun-metoden og World of Zuul-koden.
+
+### Fredag - Projektarbejde
+
+Sted: J.A.R.V.I.S.
+
+Tidspunkt: kl. 12.00 - 
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: Færdiggørelse af UML-diagrammer
+
+Tilstede: Alle
+
+Referat:
