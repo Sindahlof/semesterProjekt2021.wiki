@@ -166,12 +166,14 @@ Derefter har vi lavet CRC-kort for de forskellige klasser, som vi er kommet frem
 
 Sted: J.A.R.V.I.S.
 
-Tidspunkt: kl. 12.00 - 
+Tidspunkt: kl. 12.00 - 14.00
 
 Forberedelse: Ingen forberedelse
 
-Dagsorden: Færdiggørelse af UML-klassediagrammer
+Dagsorden: At lave et UML-klassediagram
 
 Tilstede: Alle
 
 Referat:
+Vi har lavet et foreløbigt UML-klassediagram ud fra CRC-kortene og World of Zuul-koden.
+Derudover har vi aftalt at mødes online i morgen for at uddelegere opgaverne, der skal laves i efterårsferien.
