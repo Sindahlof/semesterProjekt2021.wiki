@@ -170,7 +170,7 @@ Tidspunkt: kl. 12.00 -
 
 Forberedelse: Ingen forberedelse
 
-Dagsorden: Færdiggørelse af UML-diagrammer
+Dagsorden: Færdiggørelse af UML-klassediagrammer
 
 Tilstede: Alle
 
