@@ -182,15 +182,7 @@ Derudover har vi aftalt at mødes online i morgen for at uddelegere opgaverne, d
 
 ###  - Projektarbejde
 
-Sted:
-
-Tidspunkt: kl.
-
-Forberedelse: 
-
 Dagsorden:
-
-Tilstede:
 
 Referat:
 
