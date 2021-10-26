@@ -177,3 +177,19 @@ Tilstede: Alle
 Referat:
 Vi har lavet et foreløbigt UML-klassediagram ud fra CRC-kortene og World of Zuul-koden.
 Derudover har vi aftalt at mødes online i morgen for at uddelegere opgaverne, der skal laves i efterårsferien.
+
+## Uge 42
+
+###  - Projektarbejde
+
+Sted:
+
+Tidspunkt: kl.
+
+Forberedelse: 
+
+Dagsorden:
+
+Tilstede:
+
+Referat:
