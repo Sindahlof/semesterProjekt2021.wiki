@@ -57,11 +57,13 @@ Tilstede: Alle
 
 Referat:
 * Analysen og designet blev gennemgået:
+
 Analysen
 > * 20-30 funktionelle krav
 > * 5-7 non-funktionelle krav
 > Mscw-modellen: must, should, could og won't have
 > MVP: minimum viable product
 > Beskriv validiteten af PV-skemaet i diskussion (subjektiv vurdering)
+
 Designet
 > * Et andet software til UML (draw.io)
