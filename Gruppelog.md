@@ -193,3 +193,20 @@ Dagsorden:
 Tilstede:
 
 Referat:
+
+## Uge 43
+
+### Tirsdag - Projektarbejde
+
+Sted: Grupperum Ø32-603a-2
+
+Tidspunkt: kl. 9.00 - 16.00
+
+Forberedelse: Færdiggørelse af kode til spillet
+
+Dagsorden: At lave idegenerering, brainstorm og PV-skema
+
+Tilstede: Alle
+
+Referat:
+Vi har idegenereret og brainstormet, hvor vi er kommet frem til fem ideer til spil, hvorefter vi har lavet et PV-skema for at afgøre, hvilken ide der er den bedste ide. Derefter har vi uddybet de forskellige dele med hensyn til PV-skemaet.
