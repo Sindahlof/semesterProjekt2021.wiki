@@ -44,3 +44,24 @@ Referat:
 * Der blev talt om posteren og dens indhold, der skal afleveres fredag d. 8. oktober.
 * Der blev talt om de specifikke krav til semesterprojektet.
 * Der blev lavet en officiel mødeindkaldelse til Mads.
+
+## Vejledermøde uge 43
+
+Sted: Grupperum
+
+Tidspunkt: kl. 15.30
+
+Dagsorden: Gennemgang af analysen og designet
+
+Tilstede: Alle
+
+Referat:
+* Analysen og designet blev gennemgået:
+Analysen
+> * 20-30 funktionelle krav
+> * 5-7 non-funktionelle krav
+> Mscw-modellen: must, should, could og won't have
+> MVP: minimum viable product
+> Beskriv validiteten af PV-skemaet i diskussion (subjektiv vurdering)
+Designet
+> * Et andet software til UML (draw.io)
