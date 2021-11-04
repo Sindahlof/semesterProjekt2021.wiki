@@ -202,3 +202,35 @@ Tilstede: Alle
 
 Referat:
 Vi har idegenereret og brainstormet, hvor vi er kommet frem til fem ideer til spil, hvorefter vi har lavet et PV-skema for at afgøre, hvilken ide der er den bedste ide. Derefter har vi uddybet de forskellige dele med hensyn til PV-skemaet.
+
+## Uge 44
+
+### Tirsdag - Projektarbejde
+
+Sted: Grupperum Ø32-603a-2
+
+Tidspunkt: kl. 9.00 - 17.30
+
+Forberedelse: 
+
+Dagsorden:
+
+Tilstede:
+
+Referat:
+
+### Torsdag - Gruppemøde
+
+Sted - online / koggertrappen
+
+Tidspunkt: 14:25 - 14:40
+
+Forberedelse: ingen
+
+Dagsorden: udeligering af opgaver i projektet
+
+Tilstede: alle
+
+Referat: Der er blevet snakket om  hvilke gruppet medlemer der skal lave hvad. Eibert skal programerer færdig og eventuelt hjælpe med at skrive på første iteration, Frederik skal opdaterer UML diagram,skrive metode afsnit og skrive første iteration afsnitet, Adam og Sugani skriver analyse afnsit, Marcus laver quiz og svar, samt informationen der skal ligge i forskelige rum og beskrivelser og navne vindmølle dele.
+
+
