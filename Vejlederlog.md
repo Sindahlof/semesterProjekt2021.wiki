@@ -67,3 +67,16 @@ Analysen
 
 Designet
 > * Et andet software til UML (draw.io)
+
+## Vejledermøde uge ??
+
+Sted: Online
+
+Tidspunkt: kl. 13.00
+
+Tilstede: Alle 
+
+Dagsorden: Opfølgning/Opdatering
+
+Referat:
+Opfølgning/Opdatering
