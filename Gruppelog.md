@@ -180,7 +180,7 @@ Derudover har vi aftalt at mødes online i morgen for at uddelegere opgaverne, d
 
 ## Uge 42
 
-###  - Projektarbejde
+### Projektarbejde
 
 Dagsorden:
 
