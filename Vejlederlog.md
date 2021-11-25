@@ -68,7 +68,51 @@ Analysen
 Designet
 > * Et andet software til UML (draw.io)
 
-## Vejledermøde uge ??
+## Vejledermøde uge 44
+
+Sted: Grupperum
+
+Tidspunkt: kl. 15.30-16.15
+
+Tilstede: Eibert, Frederik og Marcus (fysisk) og Adam og Sugani (online)
+
+Dagsorden: Ingen dagsorden
+
+Referat:
+Vi fik at vide, at det ville være en god ide at lave et grid til det tekstbaserede spil, fordi så behøver vi ikke at lave det, når vi skal lave det grafikbaserede spil.
+
+## Vejledermøde uge 45 - intet vejledermøde - online seminar
+
+## Vejledermøde uge 46
+
+Sted: Online
+
+Tidspunkt: kl. 15.30-16.15
+
+Tilstede: Eibert, Frederik og Marcus (fysisk) og Adam og Sugani (online)
+
+Dagsorden: Feedback på rapporten
+
+Referat:
+Feedback på rapporten:
+* Lav en introduktion til overskrifter uden tekst 
+* Beskriv problemtræet mere 
+* Skriv Mere tekst på afgrænsning  
+* Lav om på metode-afsnit (Sindahl) 
+* Skriv, hvorfor Gantt ikke er afhængig af de forskellige grene
+* Ryk idegenerering ned til krav 
+
+* Ting til implementering: 
+> * Lav UML-diagram for iteration 1.1 og 1.2 (før og efter grid blev lavet).
+> * Skriv i implementering, som vi gjorde det her, og det her var output.
+> * Vi har lavet en quiz for at overholde følgende krav. 
+> * UML implementering (vi gjorde det her, vi fandt ud af det her, vi lavede det om, og vi fandt ud af det her) 
+> * Vi skal holde fokus på key-krav.  
+> * Kør rigtig kode 
+> * Quiz er en del af løsningen til ”Lær spiller noget”.
+> * Pro-tip: Fordel opgaverne, så der arbejdes i mindre grupper, altså nogle arbejder på rapport, og andre arbejder på koden og omvendt.
+
+## Vejledermøde uge 47
 
 Sted: Online
 
@@ -79,4 +123,4 @@ Tilstede: Alle
 Dagsorden: Opfølgning/Opdatering
 
 Referat:
-Opfølgning/Opdatering
+Vi snakkede om, hvordan vi har uddelegeret opgaver, som vejlederen foreslog.
