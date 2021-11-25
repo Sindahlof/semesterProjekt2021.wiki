@@ -233,4 +233,68 @@ Tilstede: alle
 
 Referat: Der er blevet snakket om  hvilke gruppet medlemer der skal lave hvad. Eibert skal programerer færdig og eventuelt hjælpe med at skrive på første iteration, Frederik skal opdaterer UML diagram,skrive metode afsnit og skrive første iteration afsnitet, Adam og Sugani skriver analyse afnsit, Marcus laver quiz og svar, samt informationen der skal ligge i forskelige rum og beskrivelser og navne vindmølle dele.
 
+## Uge 45
 
+### Tirsdag - Projektarbejde
+
+Sted: Grupperum Ø32-603a-2
+
+Tidspunkt: kl. 9.00 - 15.30
+
+Forberedelse: Færdiggørelse af de tildelte opgaver
+
+Dagsorden: At færdiggøre kode og rapport ift. første iteration
+
+Tilstede: Adam, Eibert, Frederik og Marcus (fysisk) og Sugani (online)
+
+Referat:
+Vi færdiggjorde kode og rapport ift. første iteration i forbindelse med at kunne aflevere det om aftenen.
+
+## Uge 46
+
+### Tirsdag - Projektarbejde
+
+Sted: Grupperum Ø32-603a-2
+
+Tidspunkt: kl. 9.00 - 15.00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: At arbejde med Java FX
+
+Tilstede: Eibert, Frederik og Marcus (fysisk) og Adam og Sugani (online)
+
+Referat:
+Vi arbejdede med Java FX, hvor vi fik styr på de basale funktionaliteter mht. vores læringsspil.
+
+## Uge 47
+
+### Tirsdag - Projektarbejde
+
+Sted: Online
+
+Tidspunkt: kl. 9.00 - 15.30
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: At lagdele kode og at skrive rapport
+
+Tilstede: Alle (online)
+
+Referat:
+Vi uddelegerede opgaverne, så nogle gruppemedlemmer lagdelte koden, imens nogle gruppemedlemmer skrev videre på rapporten.
+
+### Torsdag - Projektarbejde
+
+Sted: Software-studiezonen
+
+Tidspunkt: kl. 14.00 - 15.00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: At få styr på projektet
+
+Tilstede: Adam, Eibert, Frederik og Sugani (fysisk) og Marcus (online)
+
+Referat:
+...
