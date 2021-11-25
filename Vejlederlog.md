@@ -45,6 +45,23 @@ Referat:
 * Der blev talt om de specifikke krav til semesterprojektet.
 * Der blev lavet en officiel mødeindkaldelse til Mads.
 
+## Vejledermøde uge 40 - intet vejledermøde - fysisk seminar
+
+## Vejledermøde uge 41
+
+Sted: Grupperum
+
+Tidspunkt: kl. 15.30
+
+Dagsorden: Gruppens tilgang til projektet
+
+Tilstede: Alle
+
+Referat:
+Vi snakkede om vores tilgang til projektet, da vi påbegyndte "en ny fase" af projektet.
+
+## Vejledermøde uge 42 - intet vejledermøde - efterårsferie
+
 ## Vejledermøde uge 43
 
 Sted: Grupperum
