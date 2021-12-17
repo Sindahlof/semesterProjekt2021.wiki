@@ -303,33 +303,18 @@ Referat:
 
 ### Tirsdag - Projektarbejde
 
-Sted: Online
+Sted: Projekt rum
 
-Tidspunkt: kl. 9.00 - 15.30
-
-Forberedelse: Ingen forberedelse
-
-Dagsorden: At lagdele kode og at skrive rapport
-
-Tilstede: Alle (online)
-
-Referat:
-Vi uddelegerede opgaverne, så nogle gruppemedlemmer lagdelte koden, imens nogle gruppemedlemmer skrev videre på rapporten.
-
-### Torsdag - Projektarbejde
-
-Sted: Software-studiezonen
-
-Tidspunkt: kl. 14.00 - 15.00
+Tidspunkt: kl. 9.00 - 18.00
 
 Forberedelse: Ingen forberedelse
 
-Dagsorden: At få styr på projektet
+Dagsorden: Skrive kode og skrive rapport
 
-Tilstede: Adam, Eibert, Frederik og Sugani (fysisk) og Marcus (online)
+Tilstede: Eibert, Frederik, Adam, Sugani(online) og Marcus(online)
 
 Referat:
-...
+Vi uddelegerede opgaverne, så nogle gruppemedlemmer kodet, imens nogle gruppemedlemmer skrev videre på rapporten.
 
 ## Uge 49
 
@@ -337,31 +322,45 @@ Referat:
 
 Sted: Online
 
-Tidspunkt: kl. 9.00 - 15.30
+Tidspunkt: kl. 19.00 - 16:00
 
 Forberedelse: Ingen forberedelse
 
-Dagsorden: At lagdele kode og at skrive rapport
+Dagsorden: At skrive kode og skrive rapport
 
 Tilstede: Alle (online)
 
 Referat:
-Vi uddelegerede opgaverne, så nogle gruppemedlemmer lagdelte koden, imens nogle gruppemedlemmer skrev videre på rapporten.
+Vi uddelegerede opgaverne, så nogle gruppemedlemmer kodet, imens nogle gruppemedlemmer skrev videre på rapporten.
 
-### Torsdag - Projektarbejde
+### Onsdag - Eibert og Frederik
 
-Sted: Software-studiezonen
+Sted: Online
 
-Tidspunkt: kl. 14.00 - 15.00
+Tidspunkt: kl. 10:00 - 15:00
 
 Forberedelse: Ingen forberedelse
 
-Dagsorden: At få styr på projektet
+Dagsorden: At skrive kode.
 
-Tilstede: Adam, Eibert, Frederik og Sugani (fysisk) og Marcus (online)
+Tilstede: Alle (online)
 
 Referat:
-...
+Der blev skrevet på programmet
+
+### Torsdag - Eibert
+
+Sted: Hjemme
+
+Tidspunkt: kl. 12.00 - 16.00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: Skrive program færdigt
+
+Tilstede: Eibert
+
+Referat: Det sdiste af programmet blev skrevet færdigt
 
 ## Uge 50
 
