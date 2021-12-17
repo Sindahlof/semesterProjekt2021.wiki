@@ -298,3 +298,129 @@ Tilstede: Adam, Eibert, Frederik og Sugani (fysisk) og Marcus (online)
 
 Referat:
 ...
+
+## Uge 48
+
+### Tirsdag - Projektarbejde
+
+Sted: Online
+
+Tidspunkt: kl. 9.00 - 15.30
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: At lagdele kode og at skrive rapport
+
+Tilstede: Alle (online)
+
+Referat:
+Vi uddelegerede opgaverne, så nogle gruppemedlemmer lagdelte koden, imens nogle gruppemedlemmer skrev videre på rapporten.
+
+### Torsdag - Projektarbejde
+
+Sted: Software-studiezonen
+
+Tidspunkt: kl. 14.00 - 15.00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: At få styr på projektet
+
+Tilstede: Adam, Eibert, Frederik og Sugani (fysisk) og Marcus (online)
+
+Referat:
+...
+
+## Uge 49
+
+### Tirsdag - Projektarbejde
+
+Sted: Online
+
+Tidspunkt: kl. 9.00 - 15.30
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: At lagdele kode og at skrive rapport
+
+Tilstede: Alle (online)
+
+Referat:
+Vi uddelegerede opgaverne, så nogle gruppemedlemmer lagdelte koden, imens nogle gruppemedlemmer skrev videre på rapporten.
+
+### Torsdag - Projektarbejde
+
+Sted: Software-studiezonen
+
+Tidspunkt: kl. 14.00 - 15.00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: At få styr på projektet
+
+Tilstede: Adam, Eibert, Frederik og Sugani (fysisk) og Marcus (online)
+
+Referat:
+...
+
+## Uge 50
+
+### Tirsdag - Projektarbejde
+
+Sted: Online
+
+Tidspunkt: kl. 10.00 - 18:00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: Skrive rapport
+
+Tilstede: Alle (online)
+
+Referat:
+Der er blevet arbjedet på at skrive rapport færdigt.
+
+### Onsdag - Projektarbejde
+
+Sted: Online
+
+Tidspunkt: kl. 10.00 - 18:00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: Skrive rapport
+
+Tilstede: Alle (online)
+
+Referat:
+Der er blevet arbjedet på at skrive rapport færdigt.
+
+### Torsdag - Projektarbejde
+
+Sted: Online
+
+Tidspunkt: kl. 12.00 - 18:00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: Skrive rapport
+
+Tilstede: Alle (online)
+
+Referat:
+Der er blevet arbjedet på at skrive rapport færdigt.
+
+### Fredag - Projektarbejde
+
+Sted: Online
+
+Tidspunkt: kl. 9.00 - 18:00
+
+Forberedelse: Ingen forberedelse
+
+Dagsorden: Skrive rapport
+
+Tilstede: Sugani, Eibert, Marcus og Frederik (online) Adam kl 18:00
+
+Referart: 
+Der er blevet arbejdet på at skrive rapport færdigt og rapporten blev afleveret.
